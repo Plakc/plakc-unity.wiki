@@ -4,13 +4,13 @@ PLAKC offers the following ad units and formats:
 - In Game Billboards
 - In Game UI ads
 - Video ads
-- Interstitial ads
+- Popup interstitial ads
 
 **What versions of Unity does the PLAKC SDK support?**  
-The SDK supports Unity 5.0.0+  
+The SDK supports Unity 5.3.0+  
 
 **What is the size of Plakc SDK?**  
-As of version 5.5, the Plakc SDK is a 500KB package, however the SDK adds less than 100KB to your game's build.
+As of version 2018.0.0, the Plakc SDK is a 1.8MB package, however the SDK adds less than 250KB to your game's build.
     
 **What Android permissions are required for the SDK to work and why?**  
 The Plakc SDK requires the following permissions to be present in your manifest file:  
@@ -34,7 +34,7 @@ Yes. The SDK is capable of loading previously shown ads and displaying them.
 Yes, the PLAKC SDK can be used in VR games without any changes in integration.  
 
 **Does the SDK show ads in the Unity Editor?**
-Yes. The SDK can be integrated and run in the Unity editor. However video and interstitial ads are not supported.
+Yes. The SDK can be integrated and run in the Unity editor. However some ad formats are not supported.
   
 **My ad placement appears grey until a campaign is available**  
 You can either apply a default texture from your project assets to it, or chose them to be disabled if no ads are available in the PLAKC inspector.  
